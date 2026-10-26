@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://crestwayclearingandlogistics.lovable.app/sitemap.xml
+Sitemap: https://crestline-customs-agency.lovable.app/sitemap.xml

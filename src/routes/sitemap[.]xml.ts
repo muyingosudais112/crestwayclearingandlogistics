@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-const BASE_URL = "https://crestwayclearingandlogistics.lovable.app";
+const BASE_URL = "https://crestline-customs-agency.lovable.app";
 
 interface SitemapEntry {
   path: string;

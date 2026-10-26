@@ -29,7 +29,7 @@ export const Route = createFileRoute("/track")({
     meta: [
       { name: "twitter:title", content: "Track Shipment | Crestline Customs Agency" },
       { name: "twitter:description", content: "Track your shipment status in real time with Crestline Customs Agency. Enter your tracking ID to see progress from clearance to delivery." },
-      { property: "og:url", content: "https://crestwayclearingandlogistics.lovable.app/track" },
+      { property: "og:url", content: "https://crestline-customs-agency.lovable.app/track" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:type", content: "website" },
       { title: "Track Shipment | Crestline Customs Agency" },
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/track")({
       { property: "og:title", content: "Track Shipment — Crestline Customs Agency" },
       { property: "og:description", content: "Track your shipment status in real time with Crestline Customs Agency. Enter your tracking ID to see progress from clearance to delivery." },
     ],
-    links: [{ rel: "canonical", href: "https://crestwayclearingandlogistics.lovable.app/track" }],
+    links: [{ rel: "canonical", href: "https://crestline-customs-agency.lovable.app/track" }],
   }),
 });
 

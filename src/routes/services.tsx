@@ -15,7 +15,7 @@ export const Route = createFileRoute("/services")({
     meta: [
       { name: "twitter:title", content: "Services | Crestline Customs Agency" },
       { name: "twitter:description", content: "Crestline Customs Agency: Customs clearing, freight forwarding, warehousing and supply chain solutions — air, sea and land freight across Uganda and worldwide." },
-      { property: "og:url", content: "https://crestwayclearingandlogistics.lovable.app/services" },
+      { property: "og:url", content: "https://crestline-customs-agency.lovable.app/services" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:type", content: "website" },
       { title: "Services | Crestline Customs Agency" },
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/services")({
       { property: "og:title", content: "Logistics Services — Crestline Customs Agency" },
       { property: "og:description", content: "Crestline Customs Agency: Customs clearing, freight forwarding, warehousing and supply chain solutions — air, sea and land freight across Uganda and worldwide." },
     ],
-    links: [{ rel: "canonical", href: "https://crestwayclearingandlogistics.lovable.app/services" }],
+    links: [{ rel: "canonical", href: "https://crestline-customs-agency.lovable.app/services" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/services")({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           name: "Logistics Services — Crestline Customs Agency",
-          url: "https://crestwayclearingandlogistics.lovable.app/services",
+          url: "https://crestline-customs-agency.lovable.app/services",
           about: [
             "Customs Clearing","Freight Forwarding","Import & Export Documentation",
             "Cargo Handling","Air Freight","Sea Freight","Land Transportation",
