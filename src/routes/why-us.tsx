@@ -14,7 +14,7 @@ export const Route = createFileRoute("/why-us")({
     meta: [
       { name: "twitter:title", content: "Why Choose Us | Crestline Customs Agency" },
       { name: "twitter:description", content: "Why importers and exporters trust Crestline Customs Agency — fast customs clearance, full compliance, experienced agents and reliable delivery across Uganda." },
-      { property: "og:url", content: "https://crestwayclearingandlogistics.lovable.app/why-us" },
+      { property: "og:url", content: "https://crestline-customs-agency.lovable.app/why-us" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:type", content: "website" },
       { title: "Why Choose Us | Crestline Customs Agency" },
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/why-us")({
       { property: "og:title", content: "Why Choose Crestline Customs Agency" },
       { property: "og:description", content: "Why importers and exporters trust Crestline Customs Agency — fast customs clearance, full compliance, experienced agents and reliable delivery across Uganda." },
     ],
-    links: [{ rel: "canonical", href: "https://crestwayclearingandlogistics.lovable.app/why-us" }],
+    links: [{ rel: "canonical", href: "https://crestline-customs-agency.lovable.app/why-us" }],
   }),
 });
 

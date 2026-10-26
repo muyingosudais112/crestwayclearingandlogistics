@@ -18,7 +18,7 @@ export const Route = createFileRoute("/contact")({
     meta: [
       { name: "twitter:title", content: "Contact Us | Crestline Customs Agency" },
       { name: "twitter:description", content: "Contact Crestline Customs Agency in Kampala, Uganda for customs clearing and freight forwarding quotes. We respond within one business day." },
-      { property: "og:url", content: "https://crestwayclearingandlogistics.lovable.app/contact" },
+      { property: "og:url", content: "https://crestline-customs-agency.lovable.app/contact" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:type", content: "website" },
       { title: "Contact Us | Crestline Customs Agency" },
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/contact")({
       { property: "og:title", content: "Contact Crestline Customs Agency" },
       { property: "og:description", content: "Contact Crestline Customs Agency in Kampala, Uganda for customs clearing and freight forwarding quotes. We respond within one business day." },
     ],
-    links: [{ rel: "canonical", href: "https://crestwayclearingandlogistics.lovable.app/contact" }],
+    links: [{ rel: "canonical", href: "https://crestline-customs-agency.lovable.app/contact" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/contact")({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
           name: "Crestline Customs Agency",
-          url: "https://crestwayclearingandlogistics.lovable.app/contact",
+          url: "https://crestline-customs-agency.lovable.app/contact",
           telephone: "+256778370959",
           email: "info@crestwaylogistics.co.ug",
           address: {

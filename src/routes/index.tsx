@@ -16,7 +16,7 @@ export const Route = createFileRoute("/")({
     meta: [
       { name: "twitter:title", content: "Crestline Customs Agency | Customs & Freight Uganda" },
       { name: "twitter:description", content: "Crestline Customs Agency: Trusted customs clearing, freight forwarding & logistics in Kampala, Uganda. Air, sea & land freight, warehousing and supply chain solutions." },
-      { property: "og:url", content: "https://crestwayclearingandlogistics.lovable.app/" },
+      { property: "og:url", content: "https://crestline-customs-agency.lovable.app/" },
       { name: "twitter:card", content: "summary_large_image" },
       { title: "Crestline Customs Agency | Customs & Freight Uganda" },
       {
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
     ],
     links: [
-      { rel: "canonical", href: "https://crestwayclearingandlogistics.lovable.app/" },
+      { rel: "canonical", href: "https://crestline-customs-agency.lovable.app/" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
