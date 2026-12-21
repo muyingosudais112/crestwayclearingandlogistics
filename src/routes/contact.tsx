@@ -36,7 +36,7 @@ export const Route = createFileRoute("/contact")({
           name: "Crestline Customs Agency",
           url: "https://crestline-customs-agency.lovable.app/contact",
           telephone: "+256778370959",
-          email: "info@crestwaylogistics.co.ug",
+          email: "crestlinecustomsagency@gmail.com",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Kampala",
@@ -90,13 +90,13 @@ function ContactPage() {
                     <div className="font-semibold text-navy">Kampala, Uganda</div>
                   </div>
                 </div>
-                <a href="mailto:info@crestwaylogistics.co.ug" className="flex items-center gap-4 group">
+                <a href="mailto:crestlinecustomsagency@gmail.com" className="flex items-center gap-4 group">
                   <div className="w-12 h-12 rounded-xl bg-gradient-navy flex items-center justify-center shadow-card group-hover:shadow-gold transition-smooth">
                     <Mail className="w-5 h-5 text-gold" />
                   </div>
                   <div>
                     <div className="text-xs uppercase tracking-wider text-muted-foreground">Email</div>
-                    <div className="font-semibold text-navy">info@crestwaylogistics.co.ug</div>
+                    <div className="font-semibold text-navy">crestlinecustomsagency@gmail.com</div>
                   </div>
                 </a>
               </div>

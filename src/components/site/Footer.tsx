@@ -64,7 +64,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-white/70">
               <li>Kampala, Uganda</li>
               <li><a href="tel:+256778370959" className="hover:text-gold transition-smooth">+256 778 370959</a></li>
-              <li><a href="mailto:info@crestwaylogistics.co.ug" className="hover:text-gold transition-smooth">info@crestwaylogistics.co.ug</a></li>
+              <li><a href="mailto:crestlinecustomsagency@gmail.com" className="hover:text-gold transition-smooth">crestlinecustomsagency@gmail.com</a></li>
             </ul>
           </div>
         </div>
