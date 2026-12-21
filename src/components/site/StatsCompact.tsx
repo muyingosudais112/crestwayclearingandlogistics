@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { Package, ShieldCheck, Headphones, Globe, Award } from "lucide-react";
+import { ShieldCheck, Headphones, Globe } from "lucide-react";
 
 type Stat = {
-  icon: typeof Package;
+  icon: typeof ShieldCheck;
   value: number;
   suffix: string;
   label: string;
@@ -36,18 +36,16 @@ function Counter({ end, suffix }: { end: number; suffix: string }) {
 }
 
 const stats: Stat[] = [
-  { icon: Package, value: 500, suffix: "+", label: "Shipments Cleared" },
   { icon: ShieldCheck, value: 98, suffix: "%", label: "Clearance Success Rate" },
   { icon: Headphones, value: 24, suffix: "/7", label: "Customer Support" },
   { icon: Globe, value: 0, suffix: "", display: "East Africa", label: "Coverage" },
-  { icon: Award, value: 5, suffix: "+", label: "Years Experience" },
 ];
 
 export function StatsCompact() {
   return (
     <section className="py-12 lg:py-16 bg-background">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="rounded-2xl bg-gradient-navy shadow-elegant p-6 lg:p-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+        <div className="rounded-2xl bg-gradient-navy shadow-elegant p-6 lg:p-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
           {stats.map((s) => (
             <div
               key={s.label}

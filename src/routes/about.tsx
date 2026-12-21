@@ -57,7 +57,7 @@ function AboutPage() {
               <div className="absolute -bottom-8 -right-4 lg:-right-8 bg-gradient-navy text-white p-8 rounded-2xl shadow-elegant max-w-xs">
                 <div className="font-display text-5xl font-bold text-gold">98%</div>
                 <div className="text-sm text-white/80 mt-2">
-                  Client satisfaction across hundreds of shipments cleared annually.
+                  Client satisfaction across all shipments cleared annually.
                 </div>
               </div>
             </div>
